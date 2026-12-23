@@ -17,16 +17,21 @@ services:
       timeout: 5s
       retries: 5
 
-  mailpit:
-    image: axllent/mailpit:latest
-    container_name: aira-mailpit
+  greenmail:
+    image: greenmail/standalone:latest
+    container_name: aira-greenmail
     restart: unless-stopped
     ports:
-      - "${SMTP_PORT:-1025}:1025"   # SMTP server
-      - "${MAILPIT_UI_PORT:-8025}:8025" # Web UI per vedere le e-mail
+      - "${SMTP_PORT:-3025}:3025"       # SMTP
+      - "${IMAP_PORT:-3143}:3143"       # IMAP
+      - "${GREENMAIL_API_PORT:-8080}:8080" # API REST (ispezione/gestione caselle)
     environment:
-      MP_SMTP_AUTH_ACCEPT_ANY: 1
-      MP_SMTP_AUTH_ALLOW_INSECURE: 1
+      GREENMAIL_OPTS: >-
+        -Dgreenmail.setup.test.all
+        -Dgreenmail.hostname=0.0.0.0
+        -Dgreenmail.auth.disabled
+        -Dgreenmail.users=${GREENMAIL_USERS:-aira:aira_pass@aira.local}
+        -Dgreenmail.verbose
 
 volumes:
   postgres_data: null
