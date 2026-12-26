@@ -2,7 +2,6 @@ services:
   postgres:
     image: postgres:16-alpine
     container_name: aira-postgres
-    restart: unless-stopped
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-aira}
       POSTGRES_USER: ${POSTGRES_USER:-aira}
@@ -11,27 +10,28 @@ services:
       - "${POSTGRES_PORT:-5432}:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
-    healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-aira} -d ${POSTGRES_DB:-aira}"]
-      interval: 5s
-      timeout: 5s
-      retries: 5
 
   greenmail:
     image: greenmail/standalone:latest
     container_name: aira-greenmail
-    restart: unless-stopped
     ports:
-      - "${SMTP_PORT:-3025}:3025"       # SMTP
-      - "${IMAP_PORT:-3143}:3143"       # IMAP
-      - "${GREENMAIL_API_PORT:-8080}:8080" # API REST (ispezione/gestione caselle)
+      - "${SMTP_PORT:-3025}:3025" # SMTP: per inviare email di test nella casella
+      - "${IMAP_PORT:-3143}:3143" # IMAP: da cui AIRA legge le email in arrivo
     environment:
-      GREENMAIL_OPTS: >-
-        -Dgreenmail.setup.test.all
-        -Dgreenmail.hostname=0.0.0.0
-        -Dgreenmail.auth.disabled
-        -Dgreenmail.users=${GREENMAIL_USERS:-aira:aira_pass@aira.local}
-        -Dgreenmail.verbose
+      GREENMAIL_OPTS: "-Dgreenmail.setup.test.all -Dgreenmail.hostname=0.0.0.0 -Dgreenmail.auth.disabled"
+
+  whisper:
+    image: hwdsl2/whisper-server:latest
+    container_name: aira-whisper
+    ports:
+      - "${WHISPER_PORT:-9000}:9000"
+    environment:
+      WHISPER_MODEL: ${WHISPER_MODEL:-small}
+      WHISPER_DEVICE: cpu
+      WHISPER_COMPUTE_TYPE: int8
+    volumes:
+      - whisper_models:/var/lib/whisper
 
 volumes:
-  postgres_data: null
+  postgres_data:
+  whisper_models:
