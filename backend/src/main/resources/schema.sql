@@ -1,1 +1,0 @@
--- Schema SQL per il PoC
