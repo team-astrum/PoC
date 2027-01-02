@@ -1,0 +1,1032 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="133cm" height="71cm" viewBox="-28 -36 2657 1415" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g>
+    <rect style="fill: #ffffff" x="962.9" y="62" width="74.2" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="962.9" y="62" width="74.2" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1000" y="83.2">Tenant</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1787.5" y="62" width="105" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="1787.5" y="62" width="105" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1840" y="83.2">Anagrafica</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="2014.5" y="211.636" width="51.1" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="2014.5" y="211.636" width="51.1" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="2040.05" y="232.836">Log</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="702.9" y="582" width="74.2" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="702.9" y="582" width="74.2" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="740" y="603.2">Canale</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="935.94" y="422" width="128.1" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="935.94" y="422" width="128.1" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="999.99" y="443.2">Canale E-mail</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="928.26" y="742" width="143.5" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="928.26" y="742" width="143.5" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1000.01" y="763.2">Canale Whatsapp</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1364.4" y="422" width="151.2" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="1364.4" y="422" width="151.2" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1440" y="443.2">Richiesta E-mail</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1356.7" y="742" width="166.6" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="1356.7" y="742" width="166.6" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1440" y="763.2">Richiesta Whatsapp</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1629.59" y="581.754" width="420.7" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="1629.59" y="581.754" width="420.7" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1839.94" y="602.954">                    Richiesta                      </text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="2375.2" y="582" width="89.6" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="2375.2" y="582" width="89.6" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="2420" y="603.2">Catalogo</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="2375.2" y="842" width="89.6" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="2375.2" y="842" width="89.6" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="2420" y="863.2">Allegato</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1799.06" y="1022" width="81.9" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="1799.06" y="1022" width="81.9" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1840.01" y="1043.2">Pratica</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1742.9" y="1182" width="74.2" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="1742.9" y="1182" width="74.2" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1780" y="1203.2">Ticket</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="2039.8" y="1182" width="120.4" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="2039.8" y="1182" width="120.4" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="2100" y="1203.2">Appuntamento</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="307.5" y="582" width="105" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="307.5" y="582" width="105" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="360" y="603.2">Op. Canale</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="675.94" y="922" width="128.1" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="675.94" y="922" width="128.1" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="739.99" y="943.2">Op. Operatore</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1035.94" y="1302" width="128.1" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="1035.94" y="1302" width="128.1" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1099.99" y="1323.2">Op. Richiesta</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="691.36" y="1162" width="97.3" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="691.36" y="1162" width="97.3" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="740.01" y="1183.2">Operatore</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="322.9" y="1302" width="74.2" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="322.9" y="1302" width="74.2" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="360" y="1323.2">Utente</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="-7.9" y="762" width="135.8" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="-7.9" y="762" width="135.8" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="60" y="783.2">Amm. Aziendale</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="4.58828" y="1162.27" width="151.2" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="4.58828" y="1162.27" width="151.2" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="80.1883" y="1183.47">Amm. Piattaforma</text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="381.5,0 440,-35.1 498.5,0 440,35.1 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" points="381.5,0 440,-35.1 498.5,0 440,35.1 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="375.5" y="-6"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="504.5" y="-6"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="440" y="3.2">Appartiene</text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="689.2,260 740,229.52 790.8,260 740,290.48 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" points="689.2,260 740,229.52 790.8,260 740,290.48 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="683.2" y="254"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="796.8" y="254"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="740" y="263.2">Possiede</text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="1345.34,79.99 1399.99,47.2 1454.64,79.99 1399.99,112.78 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" points="1345.34,79.99 1399.99,47.2 1454.64,79.99 1399.99,112.78 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="1339.34" y="73.99"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1460.64" y="73.99"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1399.99" y="83.19">Associata</text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="1800.74,339.99 1839.99,316.44 1879.24,339.99 1839.99,363.54 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" points="1800.74,339.99 1839.99,316.44 1879.24,339.99 1839.99,363.54 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="1794.74" y="333.99"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1885.24" y="333.99"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1839.99" y="343.19">Invia</text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="1149.96,439.97 1220.01,397.94 1290.06,439.97 1220.01,482 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" points="1149.96,439.97 1220.01,397.94 1290.06,439.97 1220.01,482 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="1143.96" y="433.97"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1296.06" y="433.97"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1220.01" y="443.17">Riceve E-mail</text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="1142.24,760.01 1219.99,713.36 1297.74,760.01 1219.99,806.66 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" points="1142.24,760.01 1219.99,713.36 1297.74,760.01 1219.99,806.66 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="1136.24" y="754.01"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1303.74" y="754.01"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1219.99" y="763.21">Riceve Whatsapp</text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="2169.2,859.98 2220,829.5 2270.8,859.98 2220,890.46 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" points="2169.2,859.98 2220,829.5 2270.8,859.98 2220,890.46 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="2163.2" y="853.98"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2276.8" y="853.98"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="2220" y="863.18">Contiene</text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="1796.9,900 1840,874.14 1883.1,900 1840,925.86 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" points="1796.9,900 1840,874.14 1883.1,900 1840,925.86 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="1790.9" y="894"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1889.1" y="894"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1840" y="903.2">Genera</text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="316.9,780 360,754.14 403.1,780 360,805.86 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" points="316.9,780 360,754.14 403.1,780 360,805.86 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="310.9" y="774"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="409.1" y="774"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="360" y="783.2">Compie</text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="505.34,599.99 559.99,567.2 614.64,599.99 559.99,632.78 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" points="505.34,599.99 559.99,567.2 614.64,599.99 559.99,632.78 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="499.34" y="593.99"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="620.64" y="593.99"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="559.99" y="603.19">Interessa</text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="449.2,852 500,821.52 550.8,852 500,882.48 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" points="449.2,852 500,821.52 550.8,852 500,882.48 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="443.2" y="846"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="556.8" y="846"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="500" y="855.2">Effettua</text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="693.06,1060.03 740.01,1031.86 786.96,1060.03 740.01,1088.2 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" points="693.06,1060.03 740.01,1031.86 786.96,1060.03 740.01,1088.2 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="687.06" y="1054.03"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="792.96" y="1054.03"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="740.01" y="1063.23">Subisce</text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="676.9,1320 720,1294.14 763.1,1320 720,1345.86 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" points="676.9,1320 720,1294.14 763.1,1320 720,1345.86 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="670.9" y="1314"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="769.1" y="1314"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="720" y="1323.2">Svolge</text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="1373.06,1320.03 1420.01,1291.86 1466.96,1320.03 1420.01,1348.2 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" points="1373.06,1320.03 1420.01,1291.86 1466.96,1320.03 1420.01,1348.2 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="1367.06" y="1314.03"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1472.96" y="1314.03"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1420.01" y="1323.23">Traccia</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="999.99,458 1000,600 801.771,600 "/>
+    <polygon style="fill: #ffffff" points="801.771,588 777.771,600 801.771,612 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="801.771,588 777.771,600 801.771,612 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1000.01,742 1000,600 801.771,600 "/>
+    <polygon style="fill: #ffffff" points="801.771,588 777.771,600 801.771,612 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="801.771,588 777.771,600 801.771,612 "/>
+  </g>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="891.514" y="591.694">
+    <tspan x="891.514" y="591.694">(T,E)</tspan>
+  </text>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1440,458 1440,600 1604.92,599.786 "/>
+    <polygon style="fill: #ffffff" points="1604.93,611.786 1628.92,599.755 1604.9,587.786 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1604.93,611.786 1628.92,599.755 1604.9,587.786 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1440,742 1440,600 1604.92,599.786 "/>
+    <polygon style="fill: #ffffff" points="1604.93,611.786 1628.92,599.755 1604.9,587.786 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1604.93,611.786 1628.92,599.755 1604.9,587.786 "/>
+  </g>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1510.67" y="590.29">
+    <tspan x="1510.67" y="590.29">(T,E)</tspan>
+  </text>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1780,1182 1780,1120 1840,1120 1840.01,1082.67 "/>
+    <polygon style="fill: #ffffff" points="1852.01,1082.67 1840.01,1058.67 1828.01,1082.67 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1852.01,1082.67 1840.01,1058.67 1828.01,1082.67 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2100,1182 2100,1120 1840,1120 1840.01,1082.67 "/>
+    <polygon style="fill: #ffffff" points="1852.01,1082.67 1840.01,1058.67 1828.01,1082.67 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1852.01,1082.67 1840.01,1058.67 1828.01,1082.67 "/>
+  </g>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1845.88" y="1102.87">
+    <tspan x="1845.88" y="1102.87">(T,E)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="498.5,0 1000,0 1000,62 "/>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="158.616" y="1109.2">
+    <tspan x="158.616" y="1109.2">(1,1)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="966.45" y="16.0185">
+    <tspan x="966.45" y="16.0185">(0,N)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="962.9,80 740,80 740,229.52 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="740,290.48 740,582 "/>
+  <text font-size="10.4" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="956.72" y="71.576">
+    <tspan x="956.72" y="71.576">(0,N)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="745.454" y="571.94">
+    <tspan x="745.454" y="571.94">(1,1)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1037.1,80 1345.34,79.99 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1454.64,79.99 1787.5,80 "/>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1043.48" y="70.1618">
+    <tspan x="1043.48" y="70.1618">(0,N)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="1778.55" y="71.8148">
+    <tspan x="1778.55" y="71.8148">(1,N)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1839.99,363.54 1839.94,581.754 "/>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1406.63" y="127.215">
+    <tspan x="1406.63" y="127.215">(0,N)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1845.29" y="569.572">
+    <tspan x="1845.29" y="569.572">(1,1)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1064.04,440 1149.96,439.97 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1290.06,439.97 1364.4,440 "/>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1068.06" y="432.192">
+    <tspan x="1068.06" y="432.192">(0,N)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="1358.02" y="431.598">
+    <tspan x="1358.02" y="431.598">(1,1)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1071.76,760 1142.24,760.01 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1297.74,760.01 1356.7,760 "/>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1077.17" y="750.986">
+    <tspan x="1077.17" y="750.986">(0,N)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="1351.29" y="750.28">
+    <tspan x="1351.29" y="750.28">(1,1)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2050.28,617.754 2119.66,860 2169.2,859.98 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2270.8,859.98 2375.2,860 "/>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2070.78" y="666.53">
+    <tspan x="2070.78" y="666.53">(0,N)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="2368.38" y="850.4">
+    <tspan x="2368.38" y="850.4">(1,1)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1839.94,617.754 1840,874.14 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1840,925.86 1840.01,1022 "/>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1845.47" y="635.77">
+    <tspan x="1845.47" y="635.77">(0,1)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1846" y="1009.57">
+    <tspan x="1846" y="1009.57">(1,1)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="127.9,780 316.9,780 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="360,754.14 360,618 "/>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="134.771" y="771.962">
+    <tspan x="134.771" y="771.962">(0,N)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="364.91" y="645.03">
+    <tspan x="364.91" y="645.03">(1,1)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="412.5,600 505.34,599.99 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="614.64,599.99 702.9,600 "/>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="433.41" y="592.122">
+    <tspan x="433.41" y="592.122">(1,1)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="696.174" y="592.122">
+    <tspan x="696.174" y="592.122">(1,N)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="127.9,798 190,852 449.2,852 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="550.8,852 610,852 610,944 675.94,944 "/>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="162.204" y="817.314">
+    <tspan x="162.204" y="817.314">(0,N)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="655.576" y="932.122">
+    <tspan x="655.576" y="932.122">(1,1)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="739.99,958 740.01,1031.86 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="740.01,1088.2 740.01,1162 "/>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="744.364" y="984.486">
+    <tspan x="744.364" y="984.486">(1,1)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="745.454" y="1153.03">
+    <tspan x="745.454" y="1153.03">(1,N)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="499.998,1319.99 676.9,1320 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="763.1,1320 1035.94,1320 "/>
+  <text font-size="10.4" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="1010.12" y="1311.58">
+    <tspan x="1010.12" y="1311.58">(1,1)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1164.04,1320 1373.06,1320.03 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1466.96,1320.03 1560.34,1320 1629.59,617.754 "/>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1186.77" y="1311.11">
+    <tspan x="1186.77" y="1311.11">(1,1)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="1619.48" y="666.368">
+    <tspan x="1619.48" y="666.368">(0,N)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="360,582 360,546 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="360" cy="546" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="360" cy="546" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="368.454" y="547.46">
+    <tspan x="368.454" y="547.46">Timestamp Operazione</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="307.5,600 287.5,600 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="287.5" cy="600" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="287.5" cy="600" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="278.5" y="600.914">
+    <tspan x="278.5" y="600.914">Tipo Operazione (Cr / Mo / De)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="330,566 426.5,566 426.5,632 340,632 "/>
+  <g>
+    <ellipse style="fill: #000000" cx="330" cy="566" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="330" cy="566" rx="5" ry="5"/>
+  </g>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="739.99,922 740,886 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="740" cy="886" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="740" cy="886" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="747.91" y="888.004">
+    <tspan x="747.91" y="888.004">Timestamp Operazione</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="804.04,940 824.06,940 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="824.04" cy="940" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="824.04" cy="940" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="833.06" y="941.46">
+    <tspan x="833.06" y="941.46">Tipo Operazione (Cr / Mo / De)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="770,906 661.94,906 661.94,972 760,972 "/>
+  <g>
+    <ellipse style="fill: #000000" cx="770" cy="906" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="770" cy="906" rx="5" ry="5"/>
+  </g>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1099.99,1338 1100,1374 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1100" cy="1374" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1100" cy="1374" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1110.09" y="1376">
+    <tspan x="1110.09" y="1376">Timestamp Operazione</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1099.99,1302 1100,1282 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1100" cy="1282" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1100" cy="1282" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1110.09" y="1284.55">
+    <tspan x="1110.09" y="1284.55">Tipo Operazione (Cr / Mo / De)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1021.94,1309.3 1021.94,1354 1178.06,1354 1178.06,1308 "/>
+  <g>
+    <ellipse style="fill: #000000" cx="1021.94" cy="1304" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1021.94" cy="1304" rx="5" ry="5"/>
+  </g>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1000,98 1000,190 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1000,118 980,118 "/>
+  <g>
+    <ellipse style="fill: #000000" cx="980" cy="118" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="980" cy="118" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="968.81" y="120.113">
+    <tspan x="968.81" y="120.113">Id</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1000,136 980,136 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="980" cy="136" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="980" cy="136" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="968.81" y="138.113">
+    <tspan x="968.81" y="138.113">Nome</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1000,154 980,154 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="980" cy="154" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="980" cy="154" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="968.81" y="156.113">
+    <tspan x="968.81" y="156.113">Stato</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1000,172 980,172 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="980" cy="172" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="980" cy="172" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="968.81" y="174.113">
+    <tspan x="968.81" y="174.113">Timestamp Ultima Operazione</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1000,190 980,190 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="980" cy="190" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="980" cy="190" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="968.81" y="192.113">
+    <tspan x="968.81" y="192.113">Ultima Operazione</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1892.5,80 1916.5,80 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1916.73,25.89 1916.68,134.162 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1916.73,25.89 1931.57,25.89 "/>
+  <g>
+    <ellipse style="fill: #000000" cx="1936.73" cy="25.89" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1936.73" cy="25.89" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1948.85" y="29.5454">
+    <tspan x="1948.85" y="29.5454">Id</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1916.73,43.89 1931.57,43.89 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1936.73" cy="43.89" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1936.73" cy="43.89" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1948.85" y="48.3558">
+    <tspan x="1948.85" y="48.3558">Denominazione Cifrata</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1916.73,61.89 1931.57,61.89 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1936.73" cy="61.89" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1936.73" cy="61.89" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1948.85" y="65.8696">
+    <tspan x="1948.85" y="65.8696">C.F. / P. Iva</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1916.73,79.89 1931.57,79.89 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1936.73" cy="79.89" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1936.73" cy="79.89" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1948.85" y="83.3832">
+    <tspan x="1948.85" y="83.3832">Telefono Cifrato</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1916.73,97.89 1931.57,97.89 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1936.73" cy="97.89" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1936.73" cy="97.89" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1949.5" y="119.538">
+    <tspan x="1949.5" y="119.538">E-mail Cifrata</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2040.04,247.636 2040.06,322.23 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2040.06,268.23 2054.9,268.23 "/>
+  <g>
+    <ellipse style="fill: #000000" cx="2060.06" cy="268.23" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2060.06" cy="268.23" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2072.18" y="270.81">
+    <tspan x="2072.18" y="270.81">Id</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2040.06,286.23 2054.9,286.23 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="2060.06" cy="286.23" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2060.06" cy="286.23" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2072.18" y="288.81">
+    <tspan x="2072.18" y="288.81">Tipologia (Er / Wa / Su)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2040.06,304.23 2054.9,304.23 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="2060.06" cy="304.23" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2060.06" cy="304.23" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2072.18" y="306.81">
+    <tspan x="2072.18" y="306.81">Descrizione</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2040.06,322.23 2054.9,322.23 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="2060.06" cy="322.23" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2060.06" cy="322.23" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2072.18" y="324.81">
+    <tspan x="2072.18" y="324.81">Timestamp</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="740,618 740,710 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="740,638 720,638 "/>
+  <g>
+    <ellipse style="fill: #000000" cx="720" cy="638" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="720" cy="638" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="710" y="638.424">
+    <tspan x="710" y="638.424">Id</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="740,656 720,656 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="720" cy="656" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="720" cy="656" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="710" y="656.424">
+    <tspan x="710" y="656.424">Nome</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="740,674 720,674 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="720" cy="674" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="720" cy="674" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="710" y="674.424">
+    <tspan x="710" y="674.424">Stato (Attivo / Disattivo)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="740,692 720,692 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="720" cy="692" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="720" cy="692" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="710" y="692.424">
+    <tspan x="710" y="692.424">Test Connessione</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="740,710 720,710 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="720" cy="710" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="720" cy="710" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="710" y="710.424">
+    <tspan x="710" y="710.424">Esito Test Connessione</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="999.99,422 1000,312 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1000,312 980,312 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="980" cy="312" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="980" cy="312" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="970" y="313.518">
+    <tspan x="970" y="313.518">E-mail</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1000,330 980,330 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="980" cy="330" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="980" cy="330" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="970" y="331.518">
+    <tspan x="970" y="331.518">Password Cifrata</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1000,348 980,348 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="980" cy="348" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="980" cy="348" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="970" y="349.518">
+    <tspan x="970" y="349.518">Cartelle</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1000,366 980,366 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="980" cy="366" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="980" cy="366" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="970" y="367.518">
+    <tspan x="970" y="367.518">Host</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1000,384 980,384 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="980" cy="384" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="980" cy="384" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="970" y="385.518">
+    <tspan x="970" y="385.518">Porta</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1000,402 980,402 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="980" cy="402" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="980" cy="402" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="970" y="403.518">
+    <tspan x="970" y="403.518">Frequenza Di Controllo</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1000.01,778 1000,816 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1000,798 980,798 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="980" cy="798" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="980" cy="798" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="970" y="799.166">
+    <tspan x="970" y="799.166">Telefono</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1000,816 980,816 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="980" cy="816" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="980" cy="816" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="970" y="817.166">
+    <tspan x="970" y="817.166">Token Api Cifrato</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1440,422 1440,402 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1440,402 1460,402 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1460" cy="402" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1460" cy="402" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1470.71" y="403.872">
+    <tspan x="1470.71" y="403.872">Oggetto Cifrato</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1643.47,617.79 1643.45,762.262 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1643.47,637.79 1658.19,637.79 "/>
+  <g>
+    <ellipse style="fill: #000000" cx="1663.48" cy="637.78" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1663.48" cy="637.78" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1673.88" y="639.77">
+    <tspan x="1673.88" y="639.77">Id</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1643.47,655.79 1658.19,655.79 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1663.48" cy="655.8" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1663.48" cy="655.8" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1673.88" y="657.77">
+    <tspan x="1673.88" y="657.77">Titolo Cifrato</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1643.47,673.79 1658.19,673.79 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1663.48" cy="673.8" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1663.48" cy="673.8" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1673.88" y="675.77">
+    <tspan x="1673.88" y="675.77">Testo Originale Cifrato</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1643.47,691.79 1658.19,691.79 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1663.48" cy="691.8" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1663.48" cy="691.8" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1673.88" y="693.77">
+    <tspan x="1673.88" y="693.77">Testo Elaborato Cifrato</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1643.47,709.79 1658.19,709.79 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1663.48" cy="709.78" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1663.48" cy="709.78" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1673.88" y="711.77">
+    <tspan x="1673.88" y="711.77">Livello Confidenza</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1643.47,727.79 1658.19,727.79 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1663.48" cy="727.8" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1663.48" cy="727.8" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1673.88" y="729.77">
+    <tspan x="1673.88" y="729.77">Spam</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1643.47,745.79 1658.19,745.79 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1663.48" cy="745.8" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1663.48" cy="745.8" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1673.88" y="747.77">
+    <tspan x="1673.88" y="747.77">Stato</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2464.8,600 2488.8,600 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2488.8,573 2488.8,627 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2488.8,573 2508.8,573 "/>
+  <g>
+    <ellipse style="fill: #000000" cx="2508.8" cy="573" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2508.8" cy="573" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2520.92" y="574.872">
+    <tspan x="2520.92" y="574.872">Codice Prodotto</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2488.8,591 2508.8,591 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="2508.8" cy="591" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2508.8" cy="591" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2520.92" y="592.872">
+    <tspan x="2520.92" y="592.872">Descrizione</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2488.8,609 2508.8,609 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="2508.8" cy="609" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2508.8" cy="609" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2520.92" y="610.872">
+    <tspan x="2520.92" y="610.872">Prezzo</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2488.8,627 2508.8,627 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="2508.8" cy="627" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2508.8" cy="627" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2520.92" y="628.872">
+    <tspan x="2520.92" y="628.872">Valuta</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2464.8,860 2488.8,860 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2488.8,815 2488.8,905 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2488.8,815 2508.8,815 "/>
+  <g>
+    <ellipse style="fill: #000000" cx="2508.8" cy="815" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2508.8" cy="815" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2521.62" y="816.872">
+    <tspan x="2521.62" y="816.872">Id</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2488.8,833 2508.8,833 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="2508.8" cy="833" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2508.8" cy="833" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2521.62" y="834.872">
+    <tspan x="2521.62" y="834.872">Nome Cifrato</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2488.8,851 2508.8,851 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="2508.8" cy="851" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2508.8" cy="851" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2521.62" y="852.872">
+    <tspan x="2521.62" y="852.872">Sha256</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2488.8,869 2508.8,869 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="2508.8" cy="869" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2508.8" cy="869" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2521.62" y="870.872">
+    <tspan x="2521.62" y="870.872">Estensione</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2488.8,887 2508.8,887 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="2508.8" cy="887" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2508.8" cy="887" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2521.62" y="888.872">
+    <tspan x="2521.62" y="888.872">Dimensione</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2488.8,905 2508.8,905 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="2508.8" cy="905" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2508.8" cy="905" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2521.62" y="906.872">
+    <tspan x="2521.62" y="906.872">Percorso Cifrato</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1880.96,1040 1904.96,1040 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1904.96,1031 1904.96,1049 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1904.96,1031 1924.96,1031 "/>
+  <g>
+    <ellipse style="fill: #000000" cx="1924.96" cy="1031" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1924.96" cy="1031" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1937.08" y="1033.58">
+    <tspan x="1937.08" y="1033.58">Id</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1904.96,1049 1924.96,1049 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1924.96" cy="1049" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1924.96" cy="1049" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1937.08" y="1051.58">
+    <tspan x="1937.08" y="1051.58">Testo Originale Cifrato</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1780,1218 1780,1238 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1780,1238 1760,1238 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1760" cy="1238" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1760" cy="1238" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="1749.29" y="1239.87">
+    <tspan x="1749.29" y="1239.87">Testo Elaborato Cifrato</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2100,1218 2100,1274 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2100,1238 2120,1238 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="2120" cy="1238" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2120" cy="1238" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2131.42" y="1240.58">
+    <tspan x="2131.42" y="1240.58">Descrizione Cifrata</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2100,1256 2120,1256 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="2120" cy="1256" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2120" cy="1256" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2131.42" y="1258.58">
+    <tspan x="2131.42" y="1258.58">Data</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2100,1274 2120,1274 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="2120" cy="1274" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2120" cy="1274" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2131.42" y="1276.58">
+    <tspan x="2131.42" y="1276.58">Ora</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="322.9,1320 298.9,1320 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="298.9,1284 298.9,1356 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="298.9,1284 278.9,1284 "/>
+  <g>
+    <ellipse style="fill: #000000" cx="278.9" cy="1284" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="278.9" cy="1284" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="268.354" y="1285.51">
+    <tspan x="268.354" y="1285.51">E-mail</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="298.9,1302 278.9,1302 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="278.9" cy="1302" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="278.9" cy="1302" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="268.354" y="1303.51">
+    <tspan x="268.354" y="1303.51">Nome</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="298.9,1320 278.9,1320 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="278.9" cy="1320" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="278.9" cy="1320" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="268.354" y="1321.51">
+    <tspan x="268.354" y="1321.51">Cognome</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="298.9,1338 278.9,1338 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="278.9" cy="1338" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="278.9" cy="1338" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="268.354" y="1339.51">
+    <tspan x="268.354" y="1339.51">Password Con Hash</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="298.9,1356 278.9,1356 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="278.9" cy="1356" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="278.9" cy="1356" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="268.354" y="1357.51">
+    <tspan x="268.354" y="1357.51">Password Temporanea Con Hash</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="127.9,762 127.9,702 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="127.9,702 148,702 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="152" cy="702" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="152" cy="702" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="160" y="705">
+    <tspan x="160" y="705">Timestamp Ultima Operazione</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="127.9,724 148,724 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="152" cy="724" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="152" cy="724" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="160" y="727">
+    <tspan x="160" y="727">Ultima Operazione</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1399.99,112.78 1399.99,339.918 1800.74,339.918 1800.74,339.99 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1643.26,762.07 1663.26,762.07 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1663.51" cy="762.094" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1663.51" cy="762.094" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1674.19" y="765.09">
+    <tspan x="1674.19" y="765.09">Tipologia (T / A / O)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1037.1,62 1037.1,1.29499 2136.08,1.29499 2136.08,1.33812 "/>
+  <g>
+    <polygon style="fill: #ffffff" points="2136.08,1.3382 2190.73,-31.4518 2245.38,1.3382 2190.73,34.1282 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" points="2136.08,1.3382 2190.73,-31.4518 2245.38,1.3382 2190.73,34.1282 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="2130.08" y="-4.6618"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2251.38" y="-4.6618"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="2190.73" y="4.5382">Proprietà</text>
+  </g>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2245.38,1.33812 2245.38,1.66308 2464.8,1.66308 2464.8,582 "/>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1045.13" y="15.8551">
+    <tspan x="1045.13" y="15.8551">(0,N)</tspan>
+  </text>
+  <g>
+    <polygon style="fill: #ffffff" points="1523.74,229.702 1574.54,199.222 1625.34,229.702 1574.54,260.182 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" points="1523.74,229.702 1574.54,199.222 1625.34,229.702 1574.54,260.182 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="1517.74" y="223.702"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1631.34" y="223.702"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="1574.54" y="232.902">Generato</text>
+  </g>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1037.1,98 1037.1,229.492 1523.74,229.492 1523.74,229.702 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1625.34,229.702 1819.92,229.702 1819.92,229.636 2014.5,229.636 "/>
+  <text font-size="10.4" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="2497.92" y="554.034">
+    <tspan x="2497.92" y="554.034">(1,1)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1960.5" y="218.04">
+    <tspan x="1960.5" y="218.04">(1,1)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1043.25" y="128.621">
+    <tspan x="1043.25" y="128.621">(0,N)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1916.66,116.073 1931.5,116.073 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1936.66" cy="116.073" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1936.66" cy="116.073" rx="5" ry="5"/>
+  </g>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="1916.66,134.073 1931.5,134.073 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1936.66" cy="134.073" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="1936.66" cy="134.073" rx="5" ry="5"/>
+  </g>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1949.41" y="137.683">
+    <tspan x="1949.41" y="137.683">E-mail HMAC</tspan>
+  </text>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1948.6" y="101.373">
+    <tspan x="1948.6" y="101.373">Telefono HMAC</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="366.568" y="1110.38">
+    <tspan x="366.568" y="1110.38">(0,N)</tspan>
+  </text>
+  <g>
+    <rect style="fill: #ffffff" x="203.3" y="1101.44" width="151.2" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="203.3" y="1101.44" width="151.2" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="278.9" y="1122.64">Utente aziendale</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="80.1883,1198.27 80.1883,1250.13 360,1250.13 360,1277.33 "/>
+    <polygon style="fill: #ffffff" points="348,1277.33 360,1301.33 372,1277.33 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="348,1277.33 360,1301.33 372,1277.33 "/>
+  </g>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="278.9,1137.44 278.9,1193.7 279.029,1193.7 279.029,1249.96 "/>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="60,798 60,1039.95 278.9,1039.95 278.9,1076.77 "/>
+    <polygon style="fill: #ffffff" points="266.9,1076.77 278.9,1100.77 290.9,1076.77 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="266.9,1076.77 278.9,1100.77 290.9,1076.77 "/>
+  </g>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="279.326,1039.95 640.278,1039.95 640.278,1180 691.36,1180 "/>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="286.362" y="1061.4">
+    <tspan x="286.362" y="1061.4">(T,E)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="367.26" y="1252.6">
+    <tspan x="367.26" y="1252.6">(T,E)</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="500.152,1320.01 486.752,1320.01 486.752,1119.44 354.5,1119.44 "/>
+  <g>
+    <rect style="fill: #ffffff" x="2178.46" y="442.686" width="74.2" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" x="2178.46" y="442.686" width="74.2" height="36"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="2215.56" y="463.886">Ordine</text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="2003.38,460.248 2050.33,432.078 2097.28,460.248 2050.33,488.418 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" points="2003.38,460.248 2050.33,432.078 2097.28,460.248 2050.33,488.418 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="1997.38" y="454.248"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2103.28" y="454.248"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="2050.33" y="463.448">Domanda</text>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="2321.08,460.638 2375.73,427.848 2430.38,460.638 2375.73,493.428 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 0.8; stroke: #000000" points="2321.08,460.638 2375.73,427.848 2430.38,460.638 2375.73,493.428 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="2315.08" y="454.638"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2436.38" y="454.638"></text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:monospace;font-style:normal;font-weight:normal" x="2375.73" y="463.838">Fornitura</text>
+  </g>
+  <line style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" x1="2050.28" y1="581.754" x2="2050.34" y2="488.418"/>
+  <line style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" x1="2097.28" y1="460.248" x2="2178.46" y2="460.686"/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2252.66,460.686 2286.87,460.686 2286.87,460.638 2321.08,460.638 "/>
+  <line style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" x1="2375.74" y1="493.428" x2="2375.2" y2="582"/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2215.58,442.282 2215.6,421.28 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2215.48,421.342 2230.32,421.342 "/>
+  <g>
+    <ellipse style="fill: #ffffff" cx="2235.48" cy="421.342" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2235.48" cy="421.342" rx="5" ry="5"/>
+  </g>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="2166.28,442.437 2166.3,489.744 2262.92,489.632 2262.92,443.632 "/>
+  <g>
+    <ellipse style="fill: #000000" cx="2166.28" cy="437.132" rx="5" ry="5"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" cx="2166.28" cy="437.132" rx="5" ry="5"/>
+  </g>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2128.6" y="453.2">
+    <tspan x="2128.6" y="453.2">(1,1)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2056.87" y="553.249">
+    <tspan x="2056.87" y="553.249">(0,N)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2269.28" y="451.6">
+    <tspan x="2269.28" y="451.6">(1,1)</tspan>
+  </text>
+  <text font-size="10.4" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2338.04" y="553.394">
+    <tspan x="2338.04" y="553.394">(0,N)</tspan>
+  </text>
+  <text font-size="11.2" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="2245.44" y="423.416">
+    <tspan x="2245.44" y="423.416">Quantità</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 0.6; stroke: #000000" points="381.5,0 -27.3773,0 -27.3773,1119.44 203.3,1119.44 "/>
+</svg>
